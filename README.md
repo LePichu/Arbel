@@ -6,7 +6,7 @@
 > <img width="158" height="156" alt="image" src="https://github.com/user-attachments/assets/6bf94d27-da8e-45cd-9299-fcbe6d40225e" />
 > ~ Me, 2025, to VHDL after looking at it
 
-This is my *love letter* 💛 to the HDL Ecosystem *as a whole*, **VHDL-2019** got **CUCKED** in terms of platform support and I have decided to pull it out of the cuck chair myself, *hopefully* it works. 
+This is my *love letter* 💛 to the HDL Ecosystem *as a whole*, **VHDL-2019** got **CUCKED** like 67 times in terms of platform support and I have decided to pull it out of the Cuck Chair of Agartha myself, *hopefully* it works. 
 
 At the present, I am slopping the following into existence:
 | Feature | Priority | Notes |
@@ -34,4 +34,4 @@ This is *assuming you ran* `cargo install --path .` before, or just replace `arb
 Please do **NOT** contribute to this, *I am slopping it, I am slopping it so good*. 
 
 ## License
-As always, [MIT License](./LICENSE); because I am *too lazy* to pick another one. 
+As always, [MIT License](./LICENSE); because I am *too lazy* to pick another one **AND** because MIT has insane rizz points. 
