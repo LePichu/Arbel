@@ -3,7 +3,7 @@
 
 ## Lore
 > **_"I sent you my paws pls respond_"**
-> <img width="158" height="156" alt="image" src="https://gist.github.com/user-attachments/assets/f90fe942-02a4-43c7-89a4-1a9f13864df6" />
+> <img width="158" height="156" alt="image" src="https://github.com/user-attachments/assets/6bf94d27-da8e-45cd-9299-fcbe6d40225e" />
 > ~ Me, 2025, to VHDL after looking at it
 
 This is my *love letter* 💛 to the HDL Ecosystem *as a whole*, **VHDL-2019** got **CUCKED** in terms of platform support and I have decided to pull it out of the cuck chair myself, *hopefully* it works. 
