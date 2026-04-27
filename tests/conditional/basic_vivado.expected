@@ -1,0 +1,11 @@
+-- This file tests basic conditional analysis.
+library ieee;
+use ieee.std_logic_1164.all;
+
+entity test is
+end entity;
+
+architecture rtl of test is
+    -- some 2019-only construct would go here
+begin
+end architecture;

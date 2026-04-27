@@ -1,0 +1,11 @@
+-- This file tests basic conditional analysis.
+library ieee;
+use ieee.std_logic_1164.all;
+
+entity test is
+end entity;
+
+architecture rtl of test is
+    signal dbg : std_logic;  -- valid VHDL-2008
+begin
+end architecture;
